@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Gambar di HTML</title>
+</head>
+<body>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar screenshot:</p>
+  <p>
+    <img src="screen.png" width="200" height="110" style="width: 160px;border: 3px solid red;"/>
+    <img src="screen.png" width="200" height="110" style="width: 160px;border-radius: 10px;"/>
+    <img src="screen.png" width="200" height="110" style="width: 100px;height: 100px;border-radius: 100%;"/>
+  </p>
+</body>
+
+
+<body>
+  <h1>Gambar Sebagai Link</h1>
+  <p>Coba klik gambar ini:</p>
+  <p>
+    <a href="https://www.petanikode.com">
+      <img src="screen.png" width="160"/>
+    </a>
+  </p>
+</body>
+
+<body>
+  <h1>Menampilkan Gambar di HTML</h1>
+  <p>Berikut ini adalah gambar sawah:</p>
+  <p>
+    <picture>
+      <source media="(min-width: 650px)" srcset="screen.png">
+      <source media="(min-width: 450px)" srcset="screen-sm.png">
+      <img src="screen.png">
+    </picture>
+  </p>
+</html>
